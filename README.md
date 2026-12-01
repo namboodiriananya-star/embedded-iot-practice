@@ -1,4 +1,5 @@
 # embedded-iot-practice
+```cpp
 #define LED_PIN 2
 
 void setup() {
@@ -11,3 +12,4 @@ void loop() {
   digitalWrite(LED_PIN, LOW);  // LED off
   delay(500);
 }
+```
